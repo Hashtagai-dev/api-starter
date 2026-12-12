@@ -1,6 +1,6 @@
 {
   "name": "api-starter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "kind": "project",
   "entry": "README.md",
   "description": "Production-ready REST API starter with NestJS (or Hono, or FastAPI): modules per feature, validation, OpenAPI docs, auth with sessions/JWT and API keys, RBAC, cursor pagination, idempotency keys, problem-details errors, rate limits, background jobs with an outbox, observability, tests and Docker. Spec-driven, with skeleton and questionnaire",

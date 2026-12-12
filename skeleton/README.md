@@ -1,7 +1,7 @@
 # skeleton/
 
 The folder tree of the **project you will create**, with the README of each folder at the same
-path (`skeleton/apps/api/README.md` → `apps/api/README.md`). `PROJECT_README.md` becomes the
+path (`skeleton/src/modules/README.md` → `src/modules/README.md`). `PROJECT_README.md` becomes the
 root `README.md`. Skill: `folder-readmes`.
 
 The default stack is shown. For other stacks, keep the same folders and rules
