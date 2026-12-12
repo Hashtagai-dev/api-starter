@@ -1,0 +1,25 @@
+{
+  "name": "api-starter",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Production-ready REST API starter with NestJS (or Hono, or FastAPI): modules per feature, validation, OpenAPI docs, auth with sessions/JWT and API keys, RBAC, cursor pagination, idempotency keys, problem-details errors, rate limits, background jobs with an outbox, observability, tests and Docker. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "NestJS",
+    "PostgreSQL",
+    "Drizzle or Prisma",
+    "Redis + BullMQ",
+    "OpenTelemetry"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in nestjs/nest samples, honojs/hono examples, fastapi/full-stack-fastapi-template, the Stripe and GitHub API designs, RFC 9457 and the Zalando REST guidelines (no code copied)"
+}
